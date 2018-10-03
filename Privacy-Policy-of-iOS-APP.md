@@ -1,6 +1,6 @@
 Date: 2018/10/03
 
-All apps provided by this developer, Marty Huang, on Google Play are subject to the following privacy policy:
+All apps provided by this developer, Fu Chu Huang, on Google Play are subject to the following privacy policy:
 
 When the APP functions are used, we will be regarded the nature of services after you provide the necessary APP system permissions, and your personal information will be handled within the scope of the specific purpose; this APP won't use personal data for other purposes. Moreover, all information including IP address of your mobile device, used time, browser information, browsing context, and clicking event won't be recorded to any servers.
 
@@ -10,7 +10,7 @@ Any personal information won't be provided, exchanged, rented or sold to other i
 
 The privacy policy of this site will be amended at any time in accordance with the needs, the revised terms will be published to this website.
 
-中文： 本開發者Marty Huang於Google Play上提供之所有應用程式，均符合以下隱私權政策規範:
+中文： 本開發者Fu Chu Huang於Google Play上提供之所有應用程式，均符合以下隱私權政策規範:
 
 當您使用APP功能時，我們將視該服務功能性質，請您提供必要的APP系統權限，並在該特定目的範圍內處理及利用您的個人資料；本APP不會將個人資料用於其他用途。本人不會於任一伺服器記錄相關行徑，包括您使用連線設備的IP位址、使用時間、使用的瀏覽器、瀏覽及點選資料記錄等。
 
