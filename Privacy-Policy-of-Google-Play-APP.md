@@ -11,7 +11,7 @@ Any personal information won't be provided, exchanged, rented or sold to other i
 The privacy policy of this site will be amended at any time in accordance with the needs, the revised terms will be published to this website.
 
 中文：
-本開發者Marty Huang於Google Play上提供之所有應用程式，均符合以下隱私權政策規範:
+本開發者Rice Huang於Google Play上提供之所有應用程式，均符合以下隱私權政策規範:
 
 當您使用APP功能時，我們將視該服務功能性質，請您提供必要的APP系統權限，並在該特定目的範圍內處理及利用您的個人資料；本APP不會將個人資料用於其他用途。本人不會於任一伺服器記錄相關行徑，包括您使用連線設備的IP位址、使用時間、使用的瀏覽器、瀏覽及點選資料記錄等。
 
