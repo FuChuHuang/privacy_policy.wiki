@@ -2,7 +2,9 @@ Date: 2018/10/03
 
 All apps provided by this developer, Marty Huang, on Google Play are subject to the following privacy policy:
 
-When the APP functions are used, we will be regarded the nature of services after you provide the necessary APP system permissions, and your personal information will be handled within the scope of the specific purpose; this APP won't use personal data for other purposes. Moreover, all information including IP address of your mobile device, used time, browser information, browsing context, and clicking event won't be recorded to any servers.
+Our APP DO NOT collect any user's real information, such as name, location or phone number.
+
+When the APP functions are used, we will be regarded the nature of services after you provide the necessary APP system permissions, and your personal information will be handled within the scope of the specific purpose; this APP won't use personal data for other purposes. Moreover, all information including IP address of your mobile device, used time, browser information, browsing context, and clicking event  DO NOT collected and WON'T be recorded to any servers.
 
 Third party web link doesn't apply to the privacy policy here, you must refer to the privacy policy from the link site.
 
@@ -13,7 +15,7 @@ The privacy policy of this site will be amended at any time in accordance with t
 中文：
 本開發者Rice Huang於Google Play上提供之所有應用程式，均符合以下隱私權政策規範:
 
-當您使用APP功能時，我們將視該服務功能性質，請您提供必要的APP系統權限，並在該特定目的範圍內處理及利用您的個人資料；本APP不會將個人資料用於其他用途。本人不會於任一伺服器記錄相關行徑，包括您使用連線設備的IP位址、使用時間、使用的瀏覽器、瀏覽及點選資料記錄等。
+當您使用APP功能時，我們將視該服務功能性質，請您提供必要的APP系統權限，並在該特定目的範圍內處理及利用您的個人資料；本APP不會將個人資料用於其他用途。APP不會收集個人手機資料，也不會於任一伺服器記錄相關個人手機資料，包括您使用連線設備的IP位址、使用時間、使用的瀏覽器、瀏覽及點選資料記錄等。
 
 本APP其他第三方APP的網路連結，不適用本網站的隱私權保護政策，您必須參考該連結網站中的隱私權保護政策。
 
