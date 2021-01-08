@@ -8,7 +8,7 @@ Third party web link doesn't apply to the privacy policy here, you must refer to
 
 Any personal information won't be provided, exchanged, rented or sold to other individuals, groups, private enterprises or public authorities.
 
-On advertising, we use Google’s Admob solution. It will show an optional dialog to ask users if they agree to be collected personal information for personalized advertisement based on Apple’s specifications.
+On advertising, we use Google’s Admob solution. For iOS 14, APP will show an optional dialog to ask users if they agree to be collected personal information for personalized advertisement based on Apple’s specifications.
 
 The privacy policy of this site will be amended at any time in accordance with the needs, the revised terms will be published to this website.
 
@@ -20,6 +20,6 @@ The privacy policy of this site will be amended at any time in accordance with t
 
 本APP絕不會提供、交換、出租或出售任何您的個人資料給其他個人、團體、私人企業或公務機關。
 
-廣告部分，我們是使用谷歌admob方案，根據Apple制定規範，顯示用戶是否同意收集客戶資訊作為個人化廣告使用。
+廣告部分，我們是使用谷歌admob方案，根據Apple制定規範，在iOS 14顯示用戶是否同意收集客戶資訊作為個人化廣告使用。
 
 本網站隱私權保護政策將因應需求隨時進行修正，修正後的條款將刊登於網站上。
