@@ -1,6 +1,4 @@
-Date: 2018/10/03
-
-All apps provided by this developer, Marty Huang, on Google Play are subject to the following privacy policy:
+All apps provided by this developer, Simple Style, on Google Play are subject to the following privacy policy:
 
 Our APP DO NOT collect any user's real information, such as name, location or phone number.
 
@@ -13,7 +11,7 @@ Any personal information won't be provided, exchanged, rented or sold to other i
 The privacy policy of this site will be amended at any time in accordance with the needs, the revised terms will be published to this website.
 
 中文：
-本開發者Rice Huang於Google Play上提供之所有應用程式，均符合以下隱私權政策規範:
+本開發者Simple Style於Google Play上提供之所有應用程式，均符合以下隱私權政策規範:
 
 當您使用APP功能時，我們將視該服務功能性質，請您提供必要的APP系統權限，並在該特定目的範圍內處理及利用您的個人資料；本APP不會將個人資料用於其他用途。APP不會收集個人手機資料，也不會於任一伺服器記錄相關個人手機資料，包括您使用連線設備的IP位址、使用時間、使用的瀏覽器、瀏覽及點選資料記錄等。
 
