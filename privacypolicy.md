@@ -1,4 +1,4 @@
-All apps provided by this developer, Rice Huang, on Google Play are subject to the following privacy policy:
+All apps provided by this developer, Simple Style, on Google Play are subject to the following privacy policy:
 
 We understand the importance of our users’ personal information, and more importantly the information pertaining to children under 13 years of age. We do not collect or require users to enter their personal information when using our Products. We do not collect any personal information from children with our Products.
 
