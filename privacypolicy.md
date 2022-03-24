@@ -6,4 +6,4 @@ We understand the importance of our users’ personal information, and more impo
 
 * We show advertisements inside our app to help cover our development costs. The ads come from Google's AdMob network and have excluded content that may be unsuitable for kids.
 
-* We comply with Google  Families Policy Requirements, the Children’s Online Privacy Protection Act(COPPA) and General Data Protection Regulation(GDPR). W
+* We comply with Google  Families Policy Requirements, the Children’s Online Privacy Protection Act(COPPA) and General Data Protection Regulation(GDPR).
