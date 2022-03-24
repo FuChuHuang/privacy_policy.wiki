@@ -1,12 +1,16 @@
-All apps provided by this developer, Simple Style, on Google Play are subject to the following privacy policy:
+Overview
 
-This APP, Piano Do Re Mi, provide a local piano practice and listening test. All contents are suitable for children. All functions don't involve privacy and data collection. Network is only used to show advertisements. About advertisements, we adopt google play service SDK and ads contents are limited on General Audience from Google Adomb Settings. 
- 
-The more information is shown as follows:
-We understand the importance of our users’ personal information, and more importantly the information pertaining to children under 13 years of age. We do not collect or require users to enter their personal information when using our Products. We do not collect any personal information from children with our Products.
+This Privacy Policy describes the information collected by Simple Style through our mobile applications and how we use that information.
 
-* We DO NOT collect any Personal Information like name, phone number, address, location, IP address of your mobile device, used time, browser information, browsing context, and clicking event, child's name etc., from the app users.
+This APP, Piano Do Re Mi, provide a local piano practice and listening test. All contents are suitable for children. All functions don't involve privacy and data collection. Network is only used to show advertisements. 
 
-* We show advertisements inside our app to help cover our development costs. The ads come from Google's AdMob network and have excluded content that may be unsuitable for kids.
+We don't Collect Information with Our Applications.
+When you download and use our mobile applications, we don’t require you to provide any information and we don’t collect any information about you or your device.
 
-* We comply with Google  Families Policy Requirements, the Children’s Online Privacy Protection Act(COPPA) and General Data Protection Regulation(GDPR).
+We comply with the Children’s Online Privacy Protection Act.
+This applications complies with the Children’s Online Privacy Protection Act (“COPPA”). We don’t knowingly collect personal information from children under the age of 13 in violation of COPPA.
+
+About advertisements, 
+We adopt google play service SDK and Ads contents are limited on General Audience from Google Adomb Settings. All unsuitable ads contents have excluded.
+
+
