@@ -1,6 +1,6 @@
 This Privacy Policy describes the information collected and used on our APP, Piano Do Re Mi.
 
-This APP, Piano Do Re Mi, provide a local piano practice and listening test. All contents are suitable for children and all functions don't involve privacy and data collection. Network is only used to show advertisements. 
+This APP provide a local piano practice and listening test. All contents are suitable for children and all functions don't involve privacy and data collection. Network is only used to show advertisements. 
 
 We don't Collect Information with Our Applications.
 When you download and use our mobile applications, we don’t require you to provide any information and we don’t collect any information about you or your device.
