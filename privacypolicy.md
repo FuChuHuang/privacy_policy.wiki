@@ -6,7 +6,7 @@ We don't Collect Information with Our Applications.
 When you download and use our mobile applications, we don’t require you to provide any information and we don’t collect any information about you or your device.
 
 We comply with the Children’s Online Privacy Protection Act.
-This applications complies with the Children’s Online Privacy Protection Act (“COPPA”). We don’t knowingly collect personal information from children under the age of 13 in violation of COPPA.
+This applications complies with the Children’s Online Privacy Protection Act(COPPA) and General Data Protection Regulation(GDPR). We don’t knowingly collect personal information from children under the age of 13 in violation of COPPA.
 
 About advertisements, 
 We adopt google play service SDK and Ads contents are limited on General Audience from Google Admob Settings. All unsuitable ads contents have excluded. We follow Google Play Families Policy Requirements to display suitable Ads for children. The related details is shown as follows: 
