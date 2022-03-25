@@ -15,4 +15,5 @@ https://support.google.com/admob/answer/6223431
 Our Privacy policy link will be maintained and update all the time to follow the latest policy.
 https://github.com/FuChuHuang/privacy_policy/wiki/privacypolicy
 
+The privacy policy of this site will be amended at any time in accordance with the needs, the revised terms will be published to this website.
 
