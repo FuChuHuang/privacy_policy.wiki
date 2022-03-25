@@ -1,4 +1,4 @@
-This Privacy Policy describes the information collected by Simple Style through our mobile applications and how we use that information.
+This Privacy Policy describes the information collected and used on our APP, Piano Do Re Mi.
 
 This APP, Piano Do Re Mi, provide a local piano practice and listening test. All contents are suitable for children and all functions don't involve privacy and data collection. Network is only used to show advertisements. 
 
@@ -14,3 +14,6 @@ https://support.google.com/admob/answer/6223431
 
 The privacy policy of this site will be amended at any time in accordance with the needs, the revised terms will be published to this website.
 https://github.com/FuChuHuang/privacy_policy/wiki/privacypolicy
+
+Best Regards,
+Simple Style
