@@ -12,8 +12,5 @@ About advertisements,
 We adopt google play service SDK and Ads contents are limited on General Audience from Google Admob Settings. All unsuitable ads contents have excluded. We follow Google Play Families Policy Requirements to display suitable Ads for children. The related details is shown as follows: 
 https://support.google.com/admob/answer/6223431
 
-Our Privacy policy link will be maintained and updated all the time to follow the latest privacy policy.
-https://github.com/FuChuHuang/privacy_policy/wiki/privacypolicy
-
 The privacy policy of this site will be amended at any time in accordance with the needs, the revised terms will be published to this website.
-
+https://github.com/FuChuHuang/privacy_policy/wiki/privacypolicy
